@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie App</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 20px;
+  background: #1b1b1b;
+  font-size: 23px;
+  font-weight: bold;
+}
+.container {
+  padding: 18px;
+  max-width: 750px;
+  margin: auto;
+}
+.movie {
+  background: #202020;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.movie-info {
+  padding: 17px;
+}
+.movie h2 {
+  margin: 0 0 12px;
+}
+.detail {
+  color: #bbb;
+  margin: 9px 0;
+}
+video {
+  width: 100%;
+  background: black;
+  display: block;
+}
+.download {
+  display: block;
+  text-align: center;
+  background: #e50914;
+  color: white;
+  padding: 14px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 18px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>MY MOVIES</header>
+
+<div class="container">
+
+  <div class="movie">
+
+    <video controls playsinline preload="metadata">
+      <source src="./2026.mkv"
+              type="video/x-matroska">
+      Your browser does not support this video.
+    </video>
+
+    <div class="movie-info">
+
+      <h2>Example</h2>
+
+      <p class="detail">
+        Year: 2026
+      </p>
+
+      <p class="detail">
+        Languages: Hindi, Malayalam, Tamil, Telugu
+      </p>
+
+      <a class="download"
+         href="./2026.mkv"
+         download="2026.mkv">
+         Download Movie
+      </a>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
